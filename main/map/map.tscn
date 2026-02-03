@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://dw3i165it8tfp"]
+
+[ext_resource type="Script" uid="uid://tr6i7lhog543" path="res://main/map/Map.cs" id="1_bq5xo"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_0m3k7"]
+
+[node name="Map" type="Node3D"]
+script = ExtResource("1_bq5xo")
+
+[node name="Globe" type="MeshInstance3D" parent="."]
+mesh = SubResource("SphereMesh_0m3k7")
+
+[node name="Camera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]

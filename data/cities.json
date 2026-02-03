@@ -1,0 +1,274 @@
+{
+  "cities": [
+    {
+      "id": 1,
+      "name": "Tokyo",
+      "lat": 35.6895,
+      "lon": 139.6917,
+      "bvalue": 389,
+      "tvalue": 403,
+      "airports": [
+        {
+          "name": "Narita",
+          "slots": 2500,
+          "code": "NRT"
+        },
+        {
+          "name": "Haneda",
+          "slots": 2000,
+          "code": "HND"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "bvalue": 426,
+      "tvalue": 412,
+      "airports": [
+        {
+          "name": "Heathrow",
+          "slots": 3000,
+          "code": "LHR"
+        },
+        {
+          "name": "Gatwick",
+          "slots": 1500,
+          "code": "LGW"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Sydney",
+      "lat": -33.8688,
+      "lon": 151.2093,
+      "bvalue": 379,
+      "tvalue": 356,
+      "airports": [
+        {
+          "name": "Kingsford Smith",
+          "slots": 2500,
+          "code": "SYD"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Los Angeles",
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "bvalue": 393,
+      "tvalue": 405,
+      "airports": [
+        {
+          "name": "Los Angeles International",
+          "slots": 3000,
+          "code": "LAX"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "New York",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "bvalue": 452,
+      "tvalue": 445,
+      "airports": [
+        {
+          "name": "John F. Kennedy",
+          "slots": 3000,
+          "code": "JFK"
+        },
+        {
+          "name": "LaGuardia",
+          "slots": 2000,
+          "code": "LGA"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "bvalue": 387,
+      "tvalue": 401,
+      "airports": [
+        {
+          "name": "Charles de Gaulle",
+          "slots": 3000,
+          "code": "CDG"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Beijing",
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "bvalue": 375,
+      "tvalue": 349,
+      "airports": [
+        {
+          "name": "Bejing Capital",
+          "slots": 3000,
+          "code": "PEK"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Moscow",
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "bvalue": 334,
+      "tvalue": 341,
+      "airports": [
+        {
+          "name": "Sheremetyevo",
+          "slots": 2000,
+          "code": "SVO"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Rio de Janeiro",
+      "lat": -22.9068,
+      "lon": -43.1729,
+      "bvalue": 317,
+      "tvalue": 299,
+      "airports": [
+        {
+          "name": "Rio de Janeiro International",
+          "slots": 2000,
+          "code": "GIG"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Cairo",
+      "lat": 30.0444,
+      "lon": 31.2357,
+      "bvalue": 297,
+      "tvalue": 269,
+      "airports": [
+        {
+          "name": "Cairo International",
+          "slots": 2000,
+          "code": "CAI"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Toronto",
+      "lat": 43.6511,
+      "lon": -79.3837,
+      "bvalue": 314,
+      "tvalue": 307,
+      "airports": [
+        {
+          "name": "Pearson",
+          "slots": 2500,
+          "code": "YYZ"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Dubai",
+      "lat": 25.276987,
+      "lon": 55.296249,
+      "bvalue": 216,
+      "tvalue": 265,
+      "airports": [
+        {
+          "name": "Dubai International",
+          "slots": 2000,
+          "code": "DXB"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Singapore",
+      "lat": 1.3521,
+      "lon": 103.8198,
+      "bvalue": 368,
+      "tvalue": 372,
+      "airports": [
+        {
+          "name": "Changi",
+          "slots": 3000,
+          "code": "SIN"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Mumbai",
+      "lat": 19.076,
+      "lon": 72.8777,
+      "bvalue": 286,
+      "tvalue": 281,
+      "airports": [
+        {
+          "name": "Chhatrapati Shivaji Maharaj",
+          "slots": 2000,
+          "code": "BOM"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Johannesburg",
+      "lat": -26.2041,
+      "lon": 28.0473,
+      "bvalue": 262,
+      "tvalue": 271,
+      "airports": [
+        {
+          "name": "O.R. Tambo",
+          "slots": 2000,
+          "code": "JNB"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Taipei",
+      "lat": 25.033,
+      "lon": 121.5654,
+      "bvalue": 312,
+      "tvalue": 279,
+      "airports": [
+        {
+          "name": "Taoyuan",
+          "slots": 2000,
+          "code": "TPE"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Berlin",
+      "lat": 52.52,
+      "lon": 13.405,
+      "bvalue": 301,
+      "tvalue": 279,
+      "airports": [
+        {
+          "name": "Tegel",
+          "slots": 2500,
+          "code": "TXL"
+        }
+      ]
+    }
+  ]
+}
